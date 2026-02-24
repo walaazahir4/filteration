@@ -1,0 +1,146 @@
+.about {
+  position: relative;
+  background-image: url("/images/05.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.about-title {
+  font-family: 'poppins', sans-serif;
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 89.5px;
+  letter-spacing: 0%;
+}
+
+.about-text {
+  font-family: 'poppins', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.where-title {
+  font-family: 'poppins', sans-serif;
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 89.5px;
+  letter-spacing: 0%;
+  text-align: right;
+}
+
+.where-text {
+  font-family: 'poppins', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: right;
+}
+
+.about-overlay {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-image: url('/images/09.png');
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1259px;
+  height: 840px;
+  z-index: 3;
+}
+
+.editimg {
+  width: 1259px;
+  height: 840px;
+  opacity: 1;
+
+}
+
+.about-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.about-left,
+.about-right {
+  width: 50%;
+  z-index: 2;
+}
+
+.about-left {
+  padding-left: 25px;
+}
+
+.about-left img {
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+.about-right h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.btn-yellow {
+  margin-top: 20px;
+  background: #f2c94c;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  width: 280px;
+  height: 86px;
+  opacity: 1;
+  border-radius: 71px;
+  top: -460px;
+  left: -146px;
+  font-family: 'poppins', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-left {
+    width: 100%;
+    clip-path: none;
+    height: 50vh;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 40px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .about-overlay {
+    clip-path: none;
+    width: 100%;
+  }
+  }

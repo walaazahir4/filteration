@@ -1,0 +1,207 @@
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+}
+
+.hero-left {
+  position: absolute;
+  width: 80%;
+  height: 100%;
+  background: url("/images/07.png") no-repeat left;
+  background-size: cover;
+}
+
+.hero-content {
+  margin-left: auto;
+  width: 83%;
+  padding-top: 87px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 300;
+}
+
+.hero-content h1 span {
+  font-weight: 800;
+  color: #333;
+}
+
+.hero-content p {
+  margin: 20px 0;
+  color: #555;
+  max-width: 400px;
+}
+
+.badge {
+  background: #6D91EE;
+
+  width: 167px;
+  height: 50px;
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+
+
+}
+
+.lorem {
+  font-weight: 250;
+  font-size: 96px;
+  line-height: 89.5px;
+  text-align: center;
+}
+
+.doubleLorem{
+  font-family: 'Poppins', sans-serif;
+font-weight: 900;
+font-size: 56px;
+line-height: 89.5px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.helpbtn{
+  width: 280px;
+height: 86px;
+border-radius: 71px;
+
+font-family: 'Poppins', sans-serif;
+font-weight: 700;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.biglorem{
+  font-family: 'Poppins', sans-serif;
+font-weight: 600;
+font-size: 18px;
+line-height: 25.5px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.btn-primary {
+  background: #5f8df7;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+
+.section {
+  display: flex !important;
+  align-items: center;
+}
+
+.image {
+  width: 83.00006866455078;
+  height: 59.001285552978516;
+  top: -0px;
+  left: -0px;
+}
+
+.box {
+  color: #6D91EE;
+  flex: 1;
+}
+
+.firstBox {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 150px;
+  font-size: 21px;
+  font-size: 60px;
+  vertical-align: middle;
+  letter-spacing: 4%;
+  vertical-align: middle;
+
+}
+
+.secondBox {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 118%;
+  letter-spacing: 75.5%;
+  vertical-align: middle;
+}
+
+
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-left {
+    width: 50%;
+    clip-path: none;
+    height: 50vh; 
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 40px;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  .about-overlay {
+    clip-path: none;
+    width: 100%;
+  }
+  .firstBox{
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .secondBox{
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .carimg{
+    width: 50%;
+    height: 50%;
+    margin-left: 60px;
+    margin-bottom: 28px;
+  }
+
+  button{
+    width: 120px !important;
+    height: 30px!important;
+    font-size: 12px!important;
+    margin-top: 0px!important;
+    margin-left: 120px!important;
+  }
+
+  .doubleLorem, .lorem{
+    font-size: 20px!important;
+    line-height: 30px!important;
+      margin-left: 120px!important;
+  }
+  .biglorem{
+    font-size: 12px!important;
+    line-height: 18px!important;
+    width: 120px!important;
+  }
+}
